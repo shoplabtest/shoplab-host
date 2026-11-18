@@ -15,7 +15,7 @@ A remote that fails to load shows a fallback instead of breaking the shell.
 
 ```
 npm install
-npm run dev      # port 5000; Vite proxies /auth, /users, /products, /search, /categories, /cart, /orders and /payments to shoplab-gateway (GATEWAY_URL, default http://localhost:8080)
+npm run dev      # port 5000; Vite proxies /auth, /users, /products, /search, /categories, /cart, /orders, /payments and /flags to shoplab-gateway (GATEWAY_URL, default http://localhost:8080)
 npm test
 npm run build    # emits dist/assets/remoteEntry.js
 ```

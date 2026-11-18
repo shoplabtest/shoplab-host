@@ -4,7 +4,7 @@ import { defineConfig, loadEnv } from 'vite';
 
 // Paths the gateway serves. The SPA's own pages (/, /cart, /account, /checkout) are client routes: /cart is also an API
 // prefix, so it only works as a client-side navigation in dev.
-const API_PREFIXES = ['/auth', '/users', '/products', '/search', '/categories', '/cart', '/orders', '/payments'];
+const API_PREFIXES = ['/auth', '/users', '/products', '/search', '/categories', '/cart', '/orders', '/payments', '/flags'];
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
